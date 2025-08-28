@@ -1,0 +1,1 @@
+{"version":3,"file":"dev.middleware.js","sourceRoot":"","sources":["../../src/middlewares/dev.middleware.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAA4D;AAIrD,IAAM,aAAa,GAAnB,MAAM,aAAa;IACxB,GAAG,CAAC,GAAY,EAAE,GAAa,EAAE,IAAkB;QACjD,OAAO,CAAC,GAAG,CAAC,wCAAwC,CAAC,CAAC;QACtD,IAAI,EAAE,CAAC;IACT,CAAC;CACF,CAAA;AALY,sCAAa;wBAAb,aAAa;IADzB,IAAA,mBAAU,GAAE;GACA,aAAa,CAKzB"}
